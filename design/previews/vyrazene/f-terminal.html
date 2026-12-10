@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>F · Terminál</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #F2F2EF; color: #1A1C1E; font-family: 'IBM Plex Sans', sans-serif; }
+  a { color: inherit; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 32px; }
+  .mono { font-family: 'IBM Plex Mono', monospace; }
+  .win { background: #16181B; color: #E6E6E1; border-radius: 12px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(0,0,0,.45); }
+  .bar { display:flex; gap:8px; padding:14px 16px; background:#202328; }
+  .dot { width:12px; height:12px; border-radius:50%; background:#3A3E45; }
+  .c { color:#7A828E } .g { color:#00C27A } .y { color:#F4C95D } .b { color:#7CB7FF }
+  .line { display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 24px; padding:16px 0; border-bottom:1px dashed #33373E; }
+</style>
+</head>
+<body>
+<div id="dnav" style="position:sticky;top:0;z-index:99;background:#000;color:#fff;font:14px system-ui,sans-serif;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center"><a href="../index.html" style="color:#aaa;text-decoration:none;margin-right:10px">← Přehled</a><a href="../a-dilna.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">A · Dílna</a><a href="../a2-dilna-skica.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">A2 · Dílna se skicou</a><a href="../b-noc.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">B · Noc</a><a href="../g-hravy.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">G · Hravý</a><a href="../l-sloupec.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">L · Sloupec</a><a href="../l2-kalkulacka.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">L2 · Kalkulačka</a><a href="../m-skica.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">M · Skica</a><a href="../n-terminal-lidi.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">N · Terminál pro lidi</a><a href="../n2-nocni-terminal.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">N2 · Noční terminál</a><a href="../p-bento.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">P · Bento</a><a href="../p2-bento-hravy.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">P2 · Hravé bento</a><a href="../x2-vysledky.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">X2 · Výsledky</a></div>
+<div class="wrap">
+  <header class="mono" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:24px 0;font-size:15px">
+    <a href="#" style="text-decoration:none;font-weight:600;font-size:18px"><span style="color:#00A866">~/</span>webovna</a>
+    <nav style="display:flex;flex-wrap:wrap;gap:24px">
+      <a href="#" style="text-decoration:none;padding:8px 0">/sluzby-a-cenik</a>
+      <a href="#" style="text-decoration:none;padding:8px 0">/tvorba-webu</a>
+      <a href="#" style="text-decoration:none;padding:8px 14px;background:#1A1C1E;color:#F2F2EF;border-radius:6px">/kontakt</a>
+    </nav>
+  </header>
+
+  <section style="display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding:64px 0 80px">
+    <div style="flex:999 1 480px;min-width:0">
+      <p class="mono" style="margin:0 0 18px;color:#00A866;font-weight:500">$ webovna --new-web</p>
+      <h1 style="margin:0;font-weight:700;font-size:clamp(44px,6vw,80px);line-height:1.02;letter-spacing:-.035em">Weby psané ručně, řádek po řádku.</h1>
+      <p style="margin:26px 0 0;max-width:500px;font-size:19px;line-height:1.6;color:#4A4E55">Žádné šablony ani stavebnice. Rychlý a čistý kód, který Google miluje. Návrh je zdarma, platíte až když se vám líbí.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:34px">
+        <a href="#" class="mono" style="text-decoration:none;background:#00A866;color:#fff;font-weight:600;padding:17px 26px;border-radius:8px">./chci-navrh-zdarma</a>
+        <a href="#" class="mono" style="text-decoration:none;font-weight:500;padding:16px 24px;border-radius:8px;border:1.5px solid #1A1C1E">cat cenik.txt</a>
+      </div>
+    </div>
+    <div class="win mono" style="flex:1 1 380px;min-width:0;font-size:14px;line-height:1.8">
+      <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="c" style="margin-left:10px;font-size:12px">vas-web.cz</span></div>
+      <div style="padding:20px 22px">
+        <div><span class="g">✓</span> responzivní design</div>
+        <div><span class="g">✓</span> SEO + meta popisky</div>
+        <div><span class="g">✓</span> HTTPS certifikát</div>
+        <div><span class="g">✓</span> sitemap.xml + llms.txt</div>
+        <div><span class="g">✓</span> kontaktní formulář</div>
+        <div style="margin-top:10px"><span class="c">// výkon</span></div>
+        <div>PageSpeed: <span class="g">100</span> <span class="c">/ 100</span></div>
+        <div><span class="y">→</span> nasazeno na <span class="b">vas-web.cz</span><span style="background:#00C27A;color:#16181B">&nbsp;</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section style="background:#16181B;color:#E6E6E1;padding:80px 0">
+  <div class="wrap">
+    <p class="mono c" style="margin:0 0 6px">// cenik.txt</p>
+    <h2 style="margin:0 0 32px;font-size:48px;font-weight:700;letter-spacing:-.03em">Ceník</h2>
+    <div class="mono" style="font-size:17px">
+      <div class="line"><span><span class="b">web_na_miru</span> <span class="c"># jedna stránka</span></span><span class="g" style="font-weight:600">od 5 490 Kč</span></div>
+      <div class="line"><span><span class="b">dalsi_podstranka</span></span><span class="g" style="font-weight:600">od 1 500 Kč</span></div>
+      <div class="line"><span><span class="b">hosting_a_domena</span> <span class="c"># měsíčně, dle rozsahu</span></span><span class="g" style="font-weight:600">100–400 Kč</span></div>
+      <div class="line" style="border:none"><span><span class="b">konzultace_a_navrh</span></span><span class="y" style="font-weight:600">0 Kč</span></div>
+    </div>
+    <p class="mono c" style="margin:40px 0 14px">// v ceně je vždy</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px 32px;font-size:16px;color:#C9CBC4">
+      <span>Doména, hosting a e-mail</span><span>Responzivní design</span><span>SEO, meta title a description</span>
+      <span>Search Console a sitemap</span><span>Soubor llms.txt pro AI</span><span>HTTPS a zabezpečení</span>
+      <span>Kontaktní formulář</span><span>Galerie, reference, FAQ</span><span>Úpravy textů a fotografií</span>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding:80px 32px">
+  <p class="mono" style="margin:0 0 6px;color:#7A828E">// proces</p>
+  <h2 style="margin:0 0 40px;font-size:48px;font-weight:700;letter-spacing:-.03em">Jak to probíhá</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+    <div style="background:#fff;border:1.5px solid #1A1C1E;border-radius:10px;padding:24px"><p class="mono" style="margin:0;color:#00A866;font-weight:600">step_01</p><p style="margin:12px 0 6px;font-weight:600;font-size:20px">Ozvete se nám</p><p style="margin:0;line-height:1.5;color:#4A4E55">Pár vět o tom, co potřebujete.</p></div>
+    <div style="background:#fff;border:1.5px solid #1A1C1E;border-radius:10px;padding:24px"><p class="mono" style="margin:0;color:#00A866;font-weight:600">step_02</p><p style="margin:12px 0 6px;font-weight:600;font-size:20px">Návrh zdarma</p><p style="margin:0;line-height:1.5;color:#4A4E55">Podle vaší představy.</p></div>
+    <div style="background:#fff;border:1.5px solid #1A1C1E;border-radius:10px;padding:24px"><p class="mono" style="margin:0;color:#00A866;font-weight:600">step_03</p><p style="margin:12px 0 6px;font-weight:600;font-size:20px">Pokračujeme</p><p style="margin:0;line-height:1.5;color:#4A4E55">Jen když se vám návrh líbí.</p></div>
+    <div style="background:#fff;border:1.5px solid #1A1C1E;border-radius:10px;padding:24px"><p class="mono" style="margin:0;color:#00A866;font-weight:600">step_04</p><p style="margin:12px 0 6px;font-weight:600;font-size:20px">Konzultace u milníků</p><p style="margin:0;line-height:1.5;color:#4A4E55">Každý krok s vámi ověříme.</p></div>
+  </div>
+</section>
+
+<footer class="mono" style="border-top:1.5px solid #1A1C1E">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding:22px 32px;font-size:13px;color:#4A4E55">
+    <span>© 2026 webovna.eu</span><span>Patrik Smuda · IČO: [DOPLNIT] · Fyzická osoba zapsaná v živnostenském rejstříku</span>
+  </div>
+</footer>
+</body>
+</html>

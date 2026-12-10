@@ -1,0 +1,106 @@
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>C · Čistý</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#121212}a:hover{color:#B3121B}
+</style>
+</head><body><div id="dnav" style="position:sticky;top:0;z-index:99;background:#000;color:#fff;font:14px system-ui,sans-serif;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center"><a href="../index.html" style="color:#aaa;text-decoration:none;margin-right:10px">← Přehled</a><a href="../a-dilna.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">A · Dílna</a><a href="../a2-dilna-skica.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">A2 · Dílna se skicou</a><a href="../b-noc.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">B · Noc</a><a href="../g-hravy.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">G · Hravý</a><a href="../l-sloupec.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">L · Sloupec</a><a href="../l2-kalkulacka.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">L2 · Kalkulačka</a><a href="../m-skica.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">M · Skica</a><a href="../n-terminal-lidi.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">N · Terminál pro lidi</a><a href="../n2-nocni-terminal.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">N2 · Noční terminál</a><a href="../p-bento.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">P · Bento</a><a href="../p2-bento-hravy.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">P2 · Hravé bento</a><a href="../x2-vysledky.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">X2 · Výsledky</a></div>
+<div style="background: #FFFFFF; color: #121212; font-family: 'Geist', sans-serif; min-height: 100vh">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 40px; box-sizing: border-box">
+
+    <header style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; padding: 32px 0">
+      <a href="#" style="text-decoration: none; font-family: 'Instrument Serif', serif; font-size: 32px; letter-spacing: -0.01em">Webovna<span style="color: #B3121B">*</span></a>
+      <nav style="display: flex; flex-wrap: wrap; gap: 32px; font-size: 15px; font-weight: 500">
+        <a href="#" style="text-decoration: none; padding: 12px 0">Služby a ceník</a>
+        <a href="#" style="text-decoration: none; padding: 12px 0">Tvorba webu</a>
+        <a href="#" style="text-decoration: none; padding: 12px 0; color: #B3121B">Kontakt →</a>
+      </nav>
+    </header>
+
+    <section style="display: flex; flex-wrap: wrap; gap: 56px; padding: 96px 0 104px; border-bottom: 1px solid #E5E5E5">
+      <h1 style="flex: 999 1 600px; min-width: 0; margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(52px, 7.5vw, 112px); line-height: 0.98; letter-spacing: -0.02em">Poctivé weby pro <em style="color: #B3121B">malé firmy</em> a&nbsp;živnostníky.</h1>
+      <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end; gap: 28px">
+        <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A4A4A">Nejdřív vám zdarma navrhneme, jak by váš web mohl vypadat. Platíte, až když se vám návrh líbí.</p>
+        <a href="#" style="align-self: flex-start; text-decoration: none; background: #121212; color: #FFFFFF; font-weight: 500; font-size: 16px; padding: 18px 28px">Domluvit konzultaci zdarma</a>
+      </div>
+    </section>
+
+    <section style="display: flex; flex-wrap: wrap; gap: 56px; padding: 88px 0; border-bottom: 1px solid #E5E5E5">
+      <div style="flex: 1 1 280px; min-width: 0">
+        <p style="margin: 0 0 12px; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #B3121B">Ceník</p>
+        <h2 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 52px; line-height: 1.05">Jasné ceny, žádná překvapení.</h2>
+      </div>
+      <div style="flex: 999 1 560px; min-width: 0">
+        <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: baseline; padding: 24px 0; border-top: 1px solid #121212">
+          <div>
+            <p style="margin: 0; font-size: 20px; font-weight: 500">Web na míru</p>
+            <p style="margin: 4px 0 0; font-size: 15px; color: #6B6B6B">Jednostránkový web včetně všeho níže</p>
+          </div>
+          <p style="margin: 0; font-family: 'Instrument Serif', serif; font-size: 40px">od 5 490 Kč</p>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: baseline; padding: 24px 0; border-top: 1px solid #E5E5E5">
+          <div>
+            <p style="margin: 0; font-size: 20px; font-weight: 500">Další podstránka</p>
+            <p style="margin: 4px 0 0; font-size: 15px; color: #6B6B6B">Služby, galerie, reference, FAQ…</p>
+          </div>
+          <p style="margin: 0; font-family: 'Instrument Serif', serif; font-size: 40px">od 1 500 Kč</p>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: baseline; padding: 24px 0; border-top: 1px solid #E5E5E5; border-bottom: 1px solid #E5E5E5">
+          <div>
+            <p style="margin: 0; font-size: 20px; font-weight: 500">Hosting a doména</p>
+            <p style="margin: 4px 0 0; font-size: 15px; color: #6B6B6B">Měsíčně, podle rozsahu webu</p>
+          </div>
+          <p style="margin: 0; font-family: 'Instrument Serif', serif; font-size: 40px">100–400 Kč</p>
+        </div>
+        <p style="margin: 40px 0 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #6B6B6B">V ceně je vždy</p>
+        <ul style="margin: 0; padding: 0 0 0 20px; columns: 2 240px; column-gap: 40px; font-size: 16px; line-height: 1.9; color: #2A2A2A">
+          <li>Doména, hosting a 1 e-mailová schránka</li>
+          <li>Responzivní design pro všechna zařízení</li>
+          <li>SEO, meta title a description</li>
+          <li>Google Search Console a XML sitemap</li>
+          <li>Soubor llms.txt pro AI</li>
+          <li>HTTPS a zabezpečení webu</li>
+          <li>Kontaktní formulář</li>
+          <li>Galerie, reference nebo FAQ</li>
+          <li>Základní úpravy textů a fotografií</li>
+        </ul>
+      </div>
+    </section>
+
+    <section style="padding: 88px 0">
+      <p style="margin: 0 0 12px; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #B3121B">Tvorba webu</p>
+      <h2 style="margin: 0 0 56px; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 52px; line-height: 1.05">Čtyři kroky. Žádné riziko.</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px">
+        <div style="border-top: 2px solid #B3121B; padding-top: 20px">
+          <p style="margin: 0; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 28px; color: #B3121B">I.</p>
+          <p style="margin: 12px 0 8px; font-size: 19px; font-weight: 500">Ozvete se nám</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #6B6B6B">Popíšete, co potřebujete.</p>
+        </div>
+        <div style="border-top: 2px solid #121212; padding-top: 20px">
+          <p style="margin: 0; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 28px">II.</p>
+          <p style="margin: 12px 0 8px; font-size: 19px; font-weight: 500">Návrh zdarma</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #6B6B6B">Připravíme návrh podle vaší představy.</p>
+        </div>
+        <div style="border-top: 2px solid #121212; padding-top: 20px">
+          <p style="margin: 0; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 28px">III.</p>
+          <p style="margin: 12px 0 8px; font-size: 19px; font-weight: 500">Pokračujeme</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #6B6B6B">Jen když se vám návrh líbí.</p>
+        </div>
+        <div style="border-top: 2px solid #121212; padding-top: 20px">
+          <p style="margin: 0; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 28px">IV.</p>
+          <p style="margin: 12px 0 8px; font-size: 19px; font-weight: 500">Konzultace u milníků</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #6B6B6B">U každého kroku ověříme, že to sedí vašim plánům.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer style="background: #121212; color: #BDBDBD">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 32px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px">
+      <span>© 2026 Webovna · webovna.eu</span>
+      <span>Patrik Smuda · IČO: [DOPLNIT] · Fyzická osoba zapsaná v živnostenském rejstříku</span>
+    </div>
+  </footer>
+</div>
+</body></html>

@@ -1,0 +1,26 @@
+# Webovna
+
+> Webovna (webovna.eu) je tvorba webových stránek na míru pro živnostníky a malé firmy v Česku. Provozuje ji Patrik Smuda. Návrh webu je zdarma – zákazník platí, až když se mu návrh líbí.
+
+## Služby a ceník
+
+- Web na míru (jednostránkový): od 5 490 Kč, dodání do týdne
+- Každá další podstránka: od 1 500 Kč
+- Hosting a doména: 100–400 Kč měsíčně podle rozsahu webu
+- Funkce navíc (API integrace, online platby, rezervace, napojení na účetnictví nebo CRM, funkce na míru): cena dle náročnosti požadavku
+- Konzultace a návrh webu: zdarma, před jakoukoli platbou
+
+V ceně je vždy: registrace domény, hosting a 1 e-mailová schránka, responzivní design, SEO optimalizace a meta popisky, Google Search Console a XML sitemap, soubor llms.txt, HTTPS a zabezpečení, kontaktní formulář, galerie / reference / FAQ jako sekce a základní úpravy textů a fotografií.
+
+## Postup
+
+1. Zákazník se ozve přes kontaktní formulář.
+2. Dostane zdarma návrh webu podle své představy.
+3. Pokud se mu návrh líbí, pokračuje se stavbou webu.
+4. U každého milníku se výsledek společně konzultuje.
+
+## Stránky
+
+- [Služby a ceník](https://webovna.eu/): přehled služeb a cen
+- [Tvorba webu](https://webovna.eu/tvorba-webu): podrobný postup spolupráce
+- [Kontakt](https://webovna.eu/kontakt): formulář pro nezávaznou poptávku

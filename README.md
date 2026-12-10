@@ -1,24 +1,18 @@
-# README
+# Webovna
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Web pro webovna.eu: tvorba webových stránek na míru (služby a ceník, postup spolupráce, kontaktní formulář).
 
-Things you may want to cover:
+## Lokální vývoj
 
-* Ruby version
+```sh
+bin/setup
+bin/dev          # http://localhost:3000
+bin/rails test
+```
 
-* System dependencies
+E-maily se v developmentu neodesílají, ukládají se do `tmp/mails/`.
 
-* Configuration
+## Nasazení
 
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+Kamal na VPS: `bin/kamal setup` (poprvé), pak `bin/kamal deploy`.
+Klíč a odesílatel pro Resend jsou v `bin/rails credentials:edit` pod `resend:`.

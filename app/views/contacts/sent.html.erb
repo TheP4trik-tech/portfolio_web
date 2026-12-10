@@ -1,0 +1,28 @@
+<% content_for :title, "Poptávka odeslána" %>
+<% content_for :head do %><meta name="robots" content="noindex"><% end %>
+
+<div class="wrap">
+  <section class="contact success" aria-labelledby="sent-title">
+    <div class="contact__intro">
+      <span class="tag">● odesláno</span>
+      <h1 class="section-title" id="sent-title" style="font-size: clamp(38px, 5vw, 56px);">Děkuji, zpráva dorazila.</h1>
+      <p class="lead">Ozvu se vám obvykle do 24 hodin. Mezitím si můžete projít, jak tvorba webu probíhá.</p>
+      <div class="btn-row">
+        <%= link_to "Jak to probíhá", tvorba_webu_path, class: "btn btn--outline" %>
+        <%= link_to "Zpět na úvod", root_path, class: "btn btn--outline" %>
+      </div>
+    </div>
+    <div class="contact__form">
+      <div class="terminal" role="img" aria-label="Poptávka byla odeslána, další krok je návrh zdarma.">
+        <div class="terminal__bar" aria-hidden="true"><span></span><span></span><span></span></div>
+        <ul class="terminal__body" aria-hidden="true">
+          <li class="muted">$ webovna odeslat poptavka</li>
+          <li><span class="ok">✓</span> zpráva doručena Patrikovi</li>
+          <li><span class="ok">✓</span> odpověď obvykle do 24 h</li>
+          <li class="muted"># další krok: návrh zdarma</li>
+          <li style="margin-top: 8px;">čekám na odpověď <span class="cursor"></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>

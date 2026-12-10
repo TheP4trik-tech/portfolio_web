@@ -1,0 +1,74 @@
+<% content_for :title, "Tvorba webu – jak to probíhá" %>
+<% content_for :description, "Jak vzniká web na míru: ozvete se, zdarma dostanete návrh, pokračujeme jen když se vám líbí a u každého milníku vše společně zkontrolujeme." %>
+
+<div class="wrap">
+  <section class="hero" style="padding-bottom: 60px;" aria-labelledby="tvorba-title">
+    <div class="hero__text">
+      <span class="tag">tvorba webu</span>
+      <h1 class="hero__title" id="tvorba-title">Žádné riziko.<br><em>Platíte, až když se vám líbí.</em></h1>
+      <p class="lead">Celý postup je postavený tak, abyste věděli, co dostanete, dřív než zaplatíte. A u každého kroku máte slovo vy.</p>
+    </div>
+    <div class="hero__visual">
+      <div class="terminal" role="img" aria-label="Postup ve čtyřech krocích: poptávka, návrh zdarma, stavba webu a konzultace u milníků.">
+        <div class="terminal__bar" aria-hidden="true"><span></span><span></span><span></span></div>
+        <ul class="terminal__body" aria-hidden="true">
+          <li class="muted">$ webovna postup</li>
+          <li><span class="ok">[1/4]</span> poptávka přijata</li>
+          <li><span class="ok">[2/4]</span> návrh zdarma odeslán</li>
+          <li><span class="ok">[3/4]</span> líbí se? → stavím web</li>
+          <li><span class="ok">[4/4]</span> konzultace u milníků</li>
+          <li class="muted" style="margin-top: 8px;"># vy kdykoli řeknete stop <span class="cursor"></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="kroky-title">
+    <span class="tag">postup</span>
+    <h2 class="section-title" id="kroky-title">Čtyři kroky k hotovému webu</h2>
+    <ol class="timeline">
+      <li class="card">
+        <p class="step__num">01</p>
+        <div>
+          <h3 class="step__title">Ozvete se</h3>
+          <p class="step__text">Napíšete mi přes formulář pár vět: čím se zabýváte, co má web umět a jestli máte nějaký vzor, který se vám líbí. Nemusíte znát žádné technické pojmy.</p>
+        </div>
+        <p class="step__meta"><span class="tag">vy · 5 minut</span></p>
+      </li>
+      <li class="card">
+        <p class="step__num">02</p>
+        <div>
+          <h3 class="step__title">Návrh zdarma</h3>
+          <p class="step__text">Podle vaší představy připravím návrh, jak bude web vypadat. Probereme ho spolu a upravíme, dokud nebude sedět. Za návrh nic neplatíte.</p>
+        </div>
+        <p class="step__meta"><span class="tag">já · zdarma</span></p>
+      </li>
+      <li class="card card--featured">
+        <p class="step__num">03</p>
+        <div>
+          <h3 class="step__title">Líbí se vám? Pokračujeme</h3>
+          <p class="step__text">Teprve když je návrh podle vás, pustím se do stavby: zaregistruju doménu, nastavím hosting a e-mail, postavím web a vyladím ho pro Google i mobily.</p>
+        </div>
+        <p class="step__meta"><span class="tag">platíte až teď</span></p>
+      </li>
+      <li class="card">
+        <p class="step__num">04</p>
+        <div>
+          <h3 class="step__title">Konzultace u každého milníku</h3>
+          <p class="step__text">Po každé větší části vám výsledek ukážu a ověříme, že to sedí vašim plánům. Žádné překvapení na konci – vždycky víte, v jakém stavu web je.</p>
+        </div>
+        <p class="step__meta"><span class="tag">společně</span></p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" style="padding-top: 0; padding-bottom: 100px;">
+    <div class="card cta-band">
+      <div>
+        <p class="cta-band__title">Začneme návrhem zdarma?</p>
+        <p class="step__text" style="margin-top: 6px;">Nezávazně. Pokud se vám nebude líbit, nic neplatíte.</p>
+      </div>
+      <%= link_to "Chci návrh zdarma", kontakt_path, class: "btn btn--primary" %>
+    </div>
+  </section>
+</div>

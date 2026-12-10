@@ -1,0 +1,111 @@
+<% content_for :title, "Tvorba webů na míru Ostrava – od 5 490 Kč" %>
+<% content_for :description, "Tvorba webů na míru v Ostravě a online po celé ČR. Web od 5 490 Kč včetně domény, hostingu, SEO a HTTPS. Návrh zdarma – platíte, až když se vám líbí." %>
+<% content_for :head do %><%= local_business_json_ld %><% end %>
+
+<div class="wrap">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__text">
+      <span class="tag">● právě přijímám nové zakázky</span>
+      <h1 class="hero__title" id="hero-title">Technika je moje starost.<br><em>Vy dostanete hotový web.</em></h1>
+      <p class="lead">Tvořím weby pro živnostníky a firmy v Ostravě a okolí, online i po celé ČR. Nemusíte rozumět doménám, hostingu ani SEO. Řeknete mi, co děláte, a já vám zdarma ukážu návrh. Platíte, až když se vám líbí.</p>
+      <div class="btn-row">
+        <%= link_to "Chci návrh zdarma", kontakt_path, class: "btn btn--primary" %>
+        <a href="#cenik" class="btn btn--outline">Kolik to stojí?</a>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="terminal" role="img" aria-label="Ukázka: web se postaví sám – doména, mobil, Google, HTTPS a formulář jsou hotové.">
+        <div class="terminal__bar" aria-hidden="true"><span></span><span></span><span></span></div>
+        <ul class="terminal__body" aria-hidden="true">
+          <li class="muted">$ webovna postav vas-web.cz</li>
+          <li><span class="ok">✓</span> doména zaregistrována</li>
+          <li><span class="ok">✓</span> web funguje na mobilu</li>
+          <li><span class="ok">✓</span> Google o vás ví</li>
+          <li><span class="ok">✓</span> zabezpečeno (HTTPS)</li>
+          <li><span class="ok">✓</span> formulář posílá e-maily</li>
+          <li style="margin-top: 8px;">hotovo. <span class="cursor"></span></li>
+        </ul>
+      </div>
+      <p class="hero__note">↑ tohle za vás udělám já</p>
+    </div>
+  </section>
+
+  <section class="section" id="cenik" aria-labelledby="cenik-title">
+    <span class="tag">ceník</span>
+    <h2 class="section-title" id="cenik-title">Jasné ceny, srozumitelně</h2>
+
+    <div class="grid grid--3">
+      <div class="card card--featured">
+        <p class="price-card__name">Web na míru</p>
+        <p class="price-card__price">od 5 490 Kč</p>
+        <p class="price-card__note">jednostránkový web se vším</p>
+        <p class="price-card__badge">dodání do týdne</p>
+      </div>
+      <div class="card">
+        <p class="price-card__name">Další podstránka</p>
+        <p class="price-card__price">od 1 500 Kč</p>
+        <p class="price-card__note">galerie, reference, FAQ…</p>
+      </div>
+      <div class="card">
+        <p class="price-card__name">Hosting a doména</p>
+        <p class="price-card__price">100–400 Kč</p>
+        <p class="price-card__note">měsíčně, dle velikosti webu</p>
+      </div>
+    </div>
+
+    <div class="card extras">
+      <div class="extras__text">
+        <p class="price-card__name">Funkce navíc</p>
+        <p class="extras__lead">Potřebujete, aby web uměl víc? Propojím ho s dalšími službami, které používáte.</p>
+        <ul class="extras__list">
+          <li>API integrace</li>
+          <li>online platby</li>
+          <li>rezervace termínů</li>
+          <li>napojení na účetnictví nebo CRM</li>
+          <li>funkce na míru</li>
+        </ul>
+      </div>
+      <div class="extras__price">
+        <p class="extras__amount">dle náročnosti požadavku</p>
+        <p class="price-card__note">cenu vám řeknu předem, žádná překvapení</p>
+        <%= link_to "Popsat, co potřebuji", kontakt_path, class: "btn btn--outline" %>
+      </div>
+    </div>
+
+    <div class="card included">
+      <h3 class="included__title">V ceně je vždy. A co to pro vás znamená:</h3>
+      <ul class="included__list">
+        <li><b>Doména, hosting, e-mail</b>: web má adresu a vy firemní e-mail</li>
+        <li><b>Responzivní design</b>: vypadá dobře i v mobilu</li>
+        <li><b>SEO a meta popisky</b>: najdou vás na Googlu</li>
+        <li><b>Search Console a sitemap</b>: Google ví o každé stránce</li>
+        <li><b>llms.txt</b>: rozumí vám i ChatGPT a spol.</li>
+        <li><b>HTTPS</b>: zámeček v prohlížeči, žádná varování</li>
+        <li><b>Kontaktní formulář</b>: poptávky chodí rovnou na e-mail</li>
+        <li><b>Galerie, reference, FAQ</b>: podle potřeby</li>
+        <li><b>Úpravy textů a fotek</b>: pomůžu, aby to znělo dobře</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 20px; padding-bottom: 100px;" aria-labelledby="postup-title">
+    <span class="tag">postup</span>
+    <h2 class="section-title" id="postup-title">Jak to probíhá</h2>
+    <ol class="steps grid grid--4">
+      <% [
+        [ "Ozvete se", "Pár vět o tom, co potřebujete." ],
+        [ "Návrh zdarma", "Podle vaší představy." ],
+        [ "Pokračujeme", "Jen když se vám návrh líbí." ],
+        [ "Konzultace u milníků", "Každý krok s vámi ověřím." ]
+      ].each_with_index do |(title, text), i| %>
+        <li class="card">
+          <p class="step__num"><%= format("%02d", i + 1) %></p>
+          <h3 class="step__title"><%= title %></h3>
+          <p class="step__text"><%= text %></p>
+        </li>
+      <% end %>
+    </ol>
+    <p style="margin-top: 24px;"><%= link_to "Celý postup podrobně →", tvorba_webu_path, style: "font-weight: 700; color: var(--green-strong);" %></p>
+  </section>
+</div>

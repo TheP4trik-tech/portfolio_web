@@ -1,0 +1,14 @@
+<div style="font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; color: #1A1C1E; max-width: 600px;">
+  <p style="margin: 0 0 4px; font-family: monospace; color: #00875A;">$ nová poptávka z webovna.eu</p>
+  <h1 style="margin: 0 0 20px; font-size: 22px;">Poptávka od: <%= @request[:name] %></h1>
+
+  <table cellpadding="0" cellspacing="0" style="border-collapse: collapse; margin-bottom: 20px;">
+    <tr><td style="padding: 4px 16px 4px 0; color: #5B6066;">Jméno</td><td style="padding: 4px 0;"><strong><%= @request[:name] %></strong></td></tr>
+    <tr><td style="padding: 4px 16px 4px 0; color: #5B6066;">E-mail</td><td style="padding: 4px 0;"><%= mail_to @request[:email] %></td></tr>
+    <tr><td style="padding: 4px 16px 4px 0; color: #5B6066;">Telefon</td><td style="padding: 4px 0;"><%= @request[:phone].presence || "neuveden" %></td></tr>
+  </table>
+
+  <div style="background: #F7F6F2; border-left: 3px solid #00A866; padding: 16px 20px; white-space: pre-line;"><%= @request[:message] %></div>
+
+  <p style="margin: 20px 0 0; font-size: 14px; color: #5B6066;">Stačí odpovědět na tento e-mail, odpověď půjde přímo zákazníkovi.</p>
+</div>

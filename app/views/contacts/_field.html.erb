@@ -1,0 +1,9 @@
+<%# A labelled form field with an inline error message. %>
+<% error = f.object.errors[attr].first %>
+<div class="field<%= " field--error" if error %>">
+  <%= f.label attr do %><%= label %><% if local_assigns[:hint] %> <span class="hint"><%= hint %></span><% end %><% end %>
+  <%= input %>
+  <% if error %>
+    <p class="field__error" id="<%= "#{attr}_error" %>"><%= error %></p>
+  <% end %>
+</div>

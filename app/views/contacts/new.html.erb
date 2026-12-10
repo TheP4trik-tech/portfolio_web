@@ -1,0 +1,45 @@
+<% content_for :title, "Kontakt – návrh webu zdarma" %>
+<% content_for :description, "Napište mi pár vět o tom, jaký web potřebujete. Návrh je zdarma a nezávazný. Odpovídám obvykle do 24 hodin." %>
+
+<div class="wrap">
+  <section class="contact" aria-labelledby="kontakt-title">
+    <div class="contact__intro">
+      <span class="tag">kontakt</span>
+      <h1 class="section-title" id="kontakt-title" style="font-size: clamp(38px, 5vw, 56px);">Napište mi. Návrh je zdarma.</h1>
+      <p class="lead">Pár vět stačí: čím se zabýváte a co má web umět. Ozvu se vám obvykle do 24 hodin.</p>
+      <ul class="contact-facts">
+        <li>nezávazně – platíte, až když se vám návrh líbí</li>
+        <li>web na míru od 5 490 Kč</li>
+        <li>technické věci vyřeším za vás</li>
+      </ul>
+    </div>
+
+    <div class="contact__form card">
+      <% if flash[:alert] %>
+        <p class="alert alert--error" role="alert"><%= flash[:alert] %></p>
+      <% end %>
+
+      <%= form_with model: @contact_request, url: kontakt_path, scope: :contact_request do |f| %>
+        <% if @contact_request.errors.any? %>
+          <p class="alert alert--error" role="alert">Prosím opravte zvýrazněná pole.</p>
+        <% end %>
+
+        <div class="fields-2">
+          <%= render "field", f: f, attr: :name, label: "Jméno", input: f.text_field(:name, autocomplete: "name", required: true, maxlength: 100) %>
+          <%= render "field", f: f, attr: :phone, label: "Telefon", hint: "(nepovinné)", input: f.telephone_field(:phone, autocomplete: "tel", maxlength: 30) %>
+        </div>
+        <%= render "field", f: f, attr: :email, label: "E-mail", input: f.email_field(:email, autocomplete: "email", required: true, maxlength: 200) %>
+        <%= render "field", f: f, attr: :message, label: "Jaký web potřebujete?",
+                   input: f.text_area(:message, required: true, minlength: 10, maxlength: 5000, placeholder: "Např. Mám truhlářství a chci jednoduchý web s ukázkami práce a kontaktem.") %>
+
+        <div class="hp-field" aria-hidden="true">
+          <%= f.label :website, "Nevyplňujte" %>
+          <%= f.text_field :website, tabindex: -1, autocomplete: "off" %>
+        </div>
+
+        <%= f.submit "Odeslat poptávku →", class: "btn btn--primary", data: { turbo_submits_with: "Odesílám…" } %>
+        <p class="form-note">Údaje použiji jen k odpovědi na vaši poptávku. Podrobnosti najdete v <%= link_to "zásadách ochrany osobních údajů", ochrana_udaju_path %>.</p>
+      <% end %>
+    </div>
+  </section>
+</div>

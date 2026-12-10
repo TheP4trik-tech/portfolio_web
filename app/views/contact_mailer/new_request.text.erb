@@ -1,0 +1,11 @@
+Nová poptávka z webovna.eu
+
+Jméno:   <%= @request[:name] %>
+E-mail:  <%= @request[:email] %>
+Telefon: <%= @request[:phone].presence || "neuveden" %>
+
+Zpráva:
+<%= @request[:message] %>
+
+--
+Stačí odpovědět na tento e-mail, odpověď půjde přímo zákazníkovi.

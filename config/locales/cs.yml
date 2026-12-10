@@ -1,0 +1,38 @@
+cs:
+  activemodel:
+    models:
+      contact_request: Poptávka
+    attributes:
+      contact_request:
+        name: Jméno
+        email: E-mail
+        phone: Telefon
+        message: Zpráva
+    errors:
+      models:
+        contact_request:
+          attributes:
+            name:
+              blank: Napište prosím své jméno.
+              too_long: Jméno je příliš dlouhé.
+            email:
+              blank: Napište prosím e-mail, abych vám mohl odpovědět.
+              invalid: Tohle nevypadá jako platný e-mail.
+              too_long: E-mail je příliš dlouhý.
+            phone:
+              invalid: Telefon může obsahovat jen čísla, mezery a znaky + ( ) -.
+              too_long: Telefon je příliš dlouhý.
+            message:
+              blank: Napište prosím pár vět o tom, co potřebujete.
+              too_short: Zpráva je příliš krátká, napište prosím aspoň pár slov.
+              too_long: Zpráva je příliš dlouhá (maximum je 5 000 znaků).
+  errors:
+    format: "%{attribute} %{message}"
+    messages:
+      blank: je povinné
+      invalid: není platné
+      too_long: je příliš dlouhé
+      too_short: je příliš krátké
+  date:
+    formats:
+      default: "%-d. %-m. %Y"

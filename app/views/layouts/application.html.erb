@@ -1,29 +1,54 @@
 <!DOCTYPE html>
-<html>
+<html lang="cs">
   <head>
-    <title><%= content_for(:title) || "Web Stack" %></title>
+    <title><%= content_for?(:title) ? "#{yield(:title)} | Webovna" : "Webovna – tvorba webů na míru" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="application-name" content="Web Stack">
-    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="description" content="<%= content_for?(:description) ? yield(:description) : "Tvorba webů na míru pro živnostníky a malé firmy. Návrh zdarma, platíte až když se vám líbí. Web na míru od 5 490 Kč." %>">
+    <meta name="theme-color" content="#F7F6F2">
+    <link rel="canonical" href="<%= "https://webovna.eu#{request.path == "/" ? "" : request.path}" %>">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="cs_CZ">
+    <meta property="og:site_name" content="Webovna">
+    <meta property="og:title" content="<%= content_for?(:title) ? yield(:title) : "Webovna – tvorba webů na míru" %>">
+    <meta name="application-name" content="Webovna">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
 
     <%= yield :head %>
 
-    <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
-    <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
-
     <link rel="icon" href="/icon.png" type="image/png">
     <link rel="icon" href="/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/icon.png">
+    <%= preload_link_tag "figtree-latin.woff2", as: "font", type: "font/woff2", crossorigin: "anonymous" %>
 
-    <%# Includes all stylesheet files in app/assets/stylesheets %>
     <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
     <%= javascript_importmap_tags %>
   </head>
 
   <body>
-    <%= yield %>
+    <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+
+    <div class="wrap">
+      <header class="site-header">
+        <%= link_to root_path, class: "logo", "aria-label": "Webovna – úvod" do %>webovna<span>_</span><% end %>
+        <nav class="site-nav" aria-label="Hlavní navigace">
+          <%= nav_link "Služby a ceník", root_path %>
+          <%= nav_link "Tvorba webu", tvorba_webu_path %>
+          <%= nav_link "Kontakt", kontakt_path, class: "nav-cta" %>
+        </nav>
+      </header>
+    </div>
+
+    <main id="obsah">
+      <%= yield %>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>© <%= Date.current.year %> webovna.eu | Ostrava</span>
+        <%= link_to "Ochrana osobních údajů", ochrana_udaju_path %>
+        <span>Patrik Smuda · Matěje Kopeckého 602/30, 708 00 Ostrava-Poruba · IČO: 30179084 · Fyzická osoba zapsaná v živnostenském rejstříku</span>
+      </div>
+    </footer>
   </body>
 </html>

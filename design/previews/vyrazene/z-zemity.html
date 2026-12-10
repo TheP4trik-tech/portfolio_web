@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Z · Zemitý</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400,100;9..144,600,100;9..144,700,100&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #EFE6D6; color: #2C2A1E; font-family: 'Work Sans', sans-serif; overflow-x: hidden; }
+  a { color: inherit; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 32px; }
+  .soft { font-family: 'Fraunces', serif; font-variation-settings: "SOFT" 100; }
+  .olive { color: #5B6B2E; } .terra { color: #C2552B; }
+  .blob { position: absolute; z-index: 0; }
+  .card { background: #F8F2E7; border-radius: 28px; padding: 34px; position: relative; }
+</style>
+</head>
+<body>
+<div id="dnav" style="position:sticky;top:0;z-index:99;background:#000;color:#fff;font:14px system-ui,sans-serif;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center"><a href="../index.html" style="color:#aaa;text-decoration:none;margin-right:10px">← Přehled</a><a href="../a-dilna.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">A · Dílna</a><a href="../a2-dilna-skica.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">A2 · Dílna se skicou</a><a href="../b-noc.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">B · Noc</a><a href="../g-hravy.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">G · Hravý</a><a href="../l-sloupec.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">L · Sloupec</a><a href="../l2-kalkulacka.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">L2 · Kalkulačka</a><a href="../m-skica.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">M · Skica</a><a href="../n-terminal-lidi.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">N · Terminál pro lidi</a><a href="../n2-nocni-terminal.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">N2 · Noční terminál</a><a href="../p-bento.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">P · Bento</a><a href="../p2-bento-hravy.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">P2 · Hravé bento</a><a href="../x2-vysledky.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">X2 · Výsledky</a></div>
+<div class="wrap">
+  <header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:26px 0">
+    <a href="#" class="soft" style="text-decoration:none;font-weight:700;font-size:30px">webovna</a>
+    <nav style="display:flex;flex-wrap:wrap;gap:26px;font-weight:500">
+      <a href="#" style="text-decoration:none;padding:10px 0">Služby a ceník</a>
+      <a href="#" style="text-decoration:none;padding:10px 0">Tvorba webu</a>
+      <a href="#" style="text-decoration:none;padding:10px 20px;border-radius:999px;background:#5B6B2E;color:#F8F2E7">Kontakt</a>
+    </nav>
+  </header>
+
+  <section style="position:relative;padding:90px 0 110px">
+    <svg class="blob" aria-hidden="true" viewBox="0 0 200 200" style="width:420px;right:-80px;top:20px"><path fill="#D9C7A3" d="M46,-58C59,-47,68,-30,71,-12C74,6,70,25,59,40C48,55,30,66,10,71C-10,76,-32,74,-47,62C-62,50,-70,28,-72,6C-74,-16,-70,-39,-56,-51C-42,-63,-21,-64,-1,-63C19,-62,33,-69,46,-58Z" transform="translate(100 100)"/></svg>
+    <svg class="blob" aria-hidden="true" viewBox="0 0 200 200" style="width:160px;right:300px;top:300px"><path fill="#C2552B" opacity=".85" d="M38,-46C49,-36,57,-24,60,-9C63,6,61,22,52,35C43,48,27,58,9,62C-9,66,-29,64,-43,53C-57,42,-65,22,-64,3C-63,-16,-53,-34,-39,-45C-25,-56,-12,-60,2,-62C16,-64,27,-56,38,-46Z" transform="translate(100 100)"/></svg>
+    <div style="position:relative;z-index:1">
+      <p class="olive" style="margin:0 0 22px;font-weight:600">Weby pro řemeslníky, obchody a malé firmy</p>
+      <h1 class="soft" style="margin:0;max-width:780px;font-weight:600;font-size:clamp(48px,7vw,98px);line-height:1;letter-spacing:-.025em">Web, který roste <span class="terra">s&nbsp;vámi.</span></h1>
+      <p style="margin:30px 0 0;max-width:500px;font-size:19px;line-height:1.65;color:#5A5644">Zasadíme semínko — zdarma vám ukážeme návrh. Když se vám líbí, společně ho vypěstujeme do hotového webu.</p>
+      <a href="#" style="display:inline-block;margin-top:36px;text-decoration:none;background:#C2552B;color:#F8F2E7;font-weight:600;font-size:17px;padding:18px 30px;border-radius:999px">Chci návrh zdarma</a>
+    </div>
+  </section>
+
+  <section style="padding:40px 0 70px">
+    <h2 class="soft" style="margin:0 0 34px;font-weight:600;font-size:56px;letter-spacing:-.02em">Ceník</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px">
+      <div class="card" style="background:#5B6B2E;color:#F8F2E7"><p style="margin:0;font-weight:500">Web na míru · jedna stránka</p><p class="soft" style="margin:18px 0 0;font-weight:700;font-size:48px">od 5 490 Kč</p></div>
+      <div class="card"><p style="margin:0;font-weight:500">Další podstránka</p><p class="soft" style="margin:18px 0 0;font-weight:700;font-size:48px">od 1 500 Kč</p></div>
+      <div class="card"><p style="margin:0;font-weight:500">Hosting a doména · měsíčně</p><p class="soft" style="margin:18px 0 0;font-weight:700;font-size:48px">100–400 Kč</p></div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <p class="soft" style="margin:0 0 18px;font-weight:600;font-size:24px">V ceně je vždy</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px 32px;font-size:17px">
+        <span><span class="terra">❋</span> Doména, hosting a e-mail</span><span><span class="terra">❋</span> Responzivní design</span><span><span class="terra">❋</span> SEO a meta popisky</span>
+        <span><span class="terra">❋</span> Search Console a sitemap</span><span><span class="terra">❋</span> Soubor llms.txt</span><span><span class="terra">❋</span> HTTPS a zabezpečení</span>
+        <span><span class="terra">❋</span> Kontaktní formulář</span><span><span class="terra">❋</span> Galerie, reference, FAQ</span><span><span class="terra">❋</span> Úpravy textů a fotografií</span>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:40px 0 100px">
+    <h2 class="soft" style="margin:0 0 40px;font-weight:600;font-size:56px;letter-spacing:-.02em">Od semínka po sklizeň</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px">
+      <div class="card"><p class="soft terra" style="margin:0;font-size:22px;font-weight:600">Zasejeme</p><p style="margin:12px 0 6px;font-weight:600;font-size:19px">Ozvete se nám</p><p style="margin:0;color:#5A5644;line-height:1.55">Pár vět o tom, co potřebujete.</p></div>
+      <div class="card"><p class="soft terra" style="margin:0;font-size:22px;font-weight:600">Vyklíčí</p><p style="margin:12px 0 6px;font-weight:600;font-size:19px">Návrh zdarma</p><p style="margin:0;color:#5A5644;line-height:1.55">Podle vaší představy.</p></div>
+      <div class="card"><p class="soft terra" style="margin:0;font-size:22px;font-weight:600">Roste</p><p style="margin:12px 0 6px;font-weight:600;font-size:19px">Pokračujeme</p><p style="margin:0;color:#5A5644;line-height:1.55">Jen když se vám návrh líbí.</p></div>
+      <div class="card"><p class="soft terra" style="margin:0;font-size:22px;font-weight:600">Kvete</p><p style="margin:12px 0 6px;font-weight:600;font-size:19px">Konzultace u milníků</p><p style="margin:0;color:#5A5644;line-height:1.55">Každý krok s vámi ověříme.</p></div>
+    </div>
+  </section>
+
+  <footer style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding:24px 0 40px;border-top:1px solid #D3C5A8;font-size:13px;color:#5A5644">
+    <span>© 2026 webovna.eu</span><span>Patrik Smuda · IČO: [DOPLNIT] · Fyzická osoba zapsaná v živnostenském rejstříku</span>
+  </footer>
+</div>
+</body>
+</html>

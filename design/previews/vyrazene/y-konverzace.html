@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Y · Konverzace</title>
+<link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #F3F1FA; color: #1A1830; font-family: 'Rethink Sans', sans-serif; }
+  a { color: inherit; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  .msg { max-width: 78%; padding: 18px 22px; border-radius: 22px; font-size: 18px; line-height: 1.5; margin: 0; }
+  .them { background: #fff; border-bottom-left-radius: 6px; align-self: flex-start; }
+  .me { background: #1A1830; color: #fff; border-bottom-right-radius: 6px; align-self: flex-end; }
+  .who { font-size: 13px; color: #7A7694; margin: 18px 4px 6px; }
+  .chat { display: flex; flex-direction: column; gap: 8px; }
+  .acc { color: #FF7A1A; }
+  @media (max-width: 600px) { .msg { max-width: 92%; } }
+</style>
+</head>
+<body>
+<div id="dnav" style="position:sticky;top:0;z-index:99;background:#000;color:#fff;font:14px system-ui,sans-serif;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center"><a href="../index.html" style="color:#aaa;text-decoration:none;margin-right:10px">← Přehled</a><a href="../a-dilna.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">A · Dílna</a><a href="../a2-dilna-skica.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">A2 · Dílna se skicou</a><a href="../b-noc.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">B · Noc</a><a href="../g-hravy.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">G · Hravý</a><a href="../l-sloupec.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">L · Sloupec</a><a href="../l2-kalkulacka.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">L2 · Kalkulačka</a><a href="../m-skica.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">M · Skica</a><a href="../n-terminal-lidi.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">N · Terminál pro lidi</a><a href="../n2-nocni-terminal.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">N2 · Noční terminál</a><a href="../p-bento.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">P · Bento</a><a href="../p2-bento-hravy.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">P2 · Hravé bento</a><a href="../x2-vysledky.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">X2 · Výsledky</a></div>
+<header style="position:sticky;top:38px;z-index:5;background:rgba(243,241,250,.9);backdrop-filter:blur(8px);border-bottom:1px solid #E2DEF0">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:14px 24px">
+    <a href="#" style="text-decoration:none;display:flex;align-items:center;gap:12px">
+      <span style="width:42px;height:42px;border-radius:50%;background:#1A1830;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800">W</span>
+      <span><b style="display:block">Webovna</b><span style="font-size:13px;color:#2E9E5B">● online · odpovídá do 24 h</span></span>
+    </a>
+    <nav style="display:flex;flex-wrap:wrap;gap:18px;font-weight:500;font-size:15px">
+      <a href="#" style="text-decoration:none;padding:8px 0">Služby a ceník</a><a href="#" style="text-decoration:none;padding:8px 0">Tvorba webu</a><a href="#" style="text-decoration:none;padding:8px 0" class="acc">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" style="padding-top:40px;padding-bottom:40px">
+  <h1 style="margin:20px 0 6px;text-align:center;font-weight:800;font-size:clamp(34px,5vw,56px);letter-spacing:-.035em;line-height:1.05">Na web se nemusíte bát zeptat.</h1>
+  <p style="margin:0 0 30px;text-align:center;color:#7A7694">Nejčastější otázky — a upřímné odpovědi.</p>
+
+  <div class="chat">
+    <p class="who">Vy</p>
+    <p class="msg them">Dobrý den, potřebuju web, ale vůbec nevím, kde začít 😅</p>
+    <p class="who" style="align-self:flex-end">Webovna</p>
+    <p class="msg me">To je v pořádku, od toho jsem tu já. Napíšete mi pár vět o tom, co děláte, a já vám <b class="acc">zdarma</b> připravím návrh webu.</p>
+
+    <p class="who">Vy</p>
+    <p class="msg them">A kolik to bude stát?</p>
+    <p class="who" style="align-self:flex-end">Webovna</p>
+    <div class="msg me" style="padding:22px">
+      <p style="margin:0 0 14px">Ceny jsou jasné:</p>
+      <div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #3A3760"><span>Web na míru (1 stránka)</span><b>od 5 490 Kč</b></div>
+      <div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #3A3760"><span>Další podstránka</span><b>od 1 500 Kč</b></div>
+      <div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #3A3760"><span>Hosting a doména / měsíc</span><b>100–400 Kč</b></div>
+      <div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0 0;border-top:1px solid #3A3760"><span>Konzultace a návrh</span><b class="acc">zdarma</b></div>
+    </div>
+
+    <p class="who">Vy</p>
+    <p class="msg them">A co všechno v tom je? Musím si něco zařizovat sám?</p>
+    <p class="who" style="align-self:flex-end">Webovna</p>
+    <p class="msg me">Nic. V ceně je doména, hosting a e-mail, design pro mobil i počítač, SEO a meta popisky, Google Search Console a sitemap, soubor llms.txt pro AI, HTTPS, kontaktní formulář, galerie, reference nebo FAQ a základní úpravy textů a fotek.</p>
+
+    <p class="who">Vy</p>
+    <p class="msg them">A co když se mi návrh nebude líbit?</p>
+    <p class="who" style="align-self:flex-end">Webovna</p>
+    <p class="msg me">Pak nic neplatíte. Postup je jednoduchý:<br><br><b>1.</b> Ozvete se &nbsp;→&nbsp; <b>2.</b> Návrh zdarma &nbsp;→&nbsp; <b>3.</b> Líbí se? Pokračujeme &nbsp;→&nbsp; <b>4.</b> U každého milníku se vás zeptám, jestli to sedí.</p>
+
+    <p class="who">Vy</p>
+    <p class="msg them">Tak to zní dobře. Jak vám napíšu?</p>
+  </div>
+
+  <form style="margin-top:28px;display:flex;gap:10px;background:#fff;border-radius:999px;padding:8px;box-shadow:0 10px 30px -15px rgba(26,24,48,.3)" onsubmit="return false">
+    <label for="m" style="position:absolute;left:-9999px">Vaše zpráva</label>
+    <input id="m" placeholder="Napište, jaký web potřebujete…" style="flex:1;min-width:0;border:none;outline:none;font:inherit;font-size:17px;padding:12px 18px;background:transparent">
+    <button style="border:none;background:#FF7A1A;color:#fff;font:inherit;font-weight:700;padding:14px 24px;border-radius:999px;cursor:pointer">Odeslat →</button>
+  </form>
+</main>
+
+<footer class="wrap" style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding:24px 24px 40px;font-size:13px;color:#7A7694">
+  <span>© 2026 webovna.eu</span><span>Patrik Smuda · IČO: [DOPLNIT] · Fyzická osoba zapsaná v živnostenském rejstříku</span>
+</footer>
+</body>
+</html>

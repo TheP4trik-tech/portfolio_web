@@ -1,0 +1,8 @@
+{"v":3,"createdOnFiles":{"v":1,"at":"2026-12-10T17:30:00Z"},"title":"Webovna – 3 styly","launch":{"view":"canvas"},"pages":[],
+"boards":{
+"Main.dc.html":{"x":0,"y":0,"w":1280,"h":2280,"title":"A · Dílna","expand":"fill"},
+"Noc.dc.html":{"x":1360,"y":0,"w":1280,"h":2280,"title":"B · Noc","expand":"fill"},
+"Cisty.dc.html":{"x":2720,"y":0,"w":1280,"h":2280,"title":"C · Čistý","expand":"fill"}},
+"order":["Main.dc.html","Noc.dc.html","Cisty.dc.html"],
+"notes":{"nadpis":{"x":0,"y":-300,"text":"Webovna – tři směry vzhledu","kind":"title1","maxW":4000}},
+"designSystems":[]}

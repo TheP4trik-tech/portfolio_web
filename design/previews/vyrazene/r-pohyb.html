@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R · Pohyb</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #F1F0EC; color: #121212; font-family: 'Inter Tight', sans-serif; overflow-x: hidden; }
+  a { color: inherit; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 36px; }
+  .syne { font-family: 'Syne', sans-serif; font-weight: 800; letter-spacing: -.03em; }
+  .acc { color: #FF4D2E; }
+  /* nástup textu */
+  .rise { display: inline-block; opacity: 0; transform: translateY(60%); animation: rise .9s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+  /* běžící pás */
+  .marquee { display: flex; width: max-content; animation: run 22s linear infinite; }
+  @keyframes run { to { transform: translateX(-50%); } }
+  /* řádky ceníku s hover efektem */
+  .price { position: relative; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px 24px; padding: 34px 20px; border-bottom: 1.5px solid #121212; overflow: hidden; transition: color .35s; }
+  .price::before { content:""; position:absolute; inset:0; background:#121212; transform: scaleY(0); transform-origin: bottom; transition: transform .35s cubic-bezier(.2,.7,.2,1); z-index:-1; }
+  .price:hover { color: #F1F0EC; } .price:hover::before { transform: scaleY(1); }
+  .price:hover .arrow { transform: translateX(8px) rotate(-45deg); color:#FF4D2E; }
+  .arrow { display:inline-block; transition: transform .35s; }
+  .step { transition: transform .3s; } .step:hover { transform: translateY(-8px); }
+  .btn { display:inline-flex; align-items:center; gap:12px; text-decoration:none; background:#FF4D2E; color:#fff; font-weight:600; font-size:18px; padding:20px 30px; border-radius:999px; transition: gap .3s, background .3s; }
+  .btn:hover { gap: 22px; background:#121212; }
+  @media (prefers-reduced-motion: reduce) { .rise, .marquee { animation: none; opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+<div id="dnav" style="position:sticky;top:0;z-index:99;background:#000;color:#fff;font:14px system-ui,sans-serif;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center"><a href="../index.html" style="color:#aaa;text-decoration:none;margin-right:10px">← Přehled</a><a href="../a-dilna.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">A · Dílna</a><a href="../a2-dilna-skica.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">A2 · Dílna se skicou</a><a href="../b-noc.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">B · Noc</a><a href="../g-hravy.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">G · Hravý</a><a href="../l-sloupec.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">L · Sloupec</a><a href="../l2-kalkulacka.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">L2 · Kalkulačka</a><a href="../m-skica.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">M · Skica</a><a href="../n-terminal-lidi.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">N · Terminál pro lidi</a><a href="../n2-nocni-terminal.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">N2 · Noční terminál</a><a href="../p-bento.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">P · Bento</a><a href="../p2-bento-hravy.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">P2 · Hravé bento</a><a href="../x2-vysledky.html" style="color:#fff;text-decoration:none;padding:4px 10px;border-radius:6px;">X2 · Výsledky</a></div>
+<div class="wrap">
+  <header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:26px 0">
+    <a href="#" class="syne" style="text-decoration:none;font-size:26px">webovna<span class="acc">*</span></a>
+    <nav style="display:flex;flex-wrap:wrap;gap:28px;font-weight:500">
+      <a href="#" style="text-decoration:none;padding:10px 0">Služby a ceník</a>
+      <a href="#" style="text-decoration:none;padding:10px 0">Tvorba webu</a>
+      <a href="#" style="text-decoration:none;padding:10px 0;border-bottom:2px solid #FF4D2E">Kontakt</a>
+    </nav>
+  </header>
+
+  <section style="padding:100px 0 70px">
+    <h1 class="syne" style="margin:0;font-size:clamp(56px,10vw,160px);line-height:.92">
+      <span style="display:block;overflow:hidden"><span class="rise">Weby, které</span></span>
+      <span style="display:block;overflow:hidden"><span class="rise" style="animation-delay:.12s">se <span class="acc">hýbou</span></span></span>
+      <span style="display:block;overflow:hidden"><span class="rise" style="animation-delay:.24s">dopředu.</span></span>
+    </h1>
+    <div style="display:flex;flex-wrap:wrap;gap:36px;justify-content:space-between;align-items:flex-end;margin-top:56px">
+      <p style="margin:0;max-width:480px;font-size:20px;line-height:1.55;color:#4A4A46">Moderní web s jemnými animacemi, které zaujmou, ale nezdržují. Návrh vždy zdarma, platíte až když se vám líbí.</p>
+      <a href="#" class="btn">Chci návrh zdarma <span>→</span></a>
+    </div>
+  </section>
+</div>
+
+<div style="background:#121212;color:#F1F0EC;padding:22px 0;overflow:hidden">
+  <div class="marquee syne" style="font-size:44px;gap:40px">
+    <span>Responzivní design</span><span class="acc">✺</span><span>SEO</span><span class="acc">✺</span><span>HTTPS</span><span class="acc">✺</span><span>Doména a hosting</span><span class="acc">✺</span><span>Kontaktní formulář</span><span class="acc">✺</span><span>llms.txt</span><span class="acc">✺</span>
+    <span>Responzivní design</span><span class="acc">✺</span><span>SEO</span><span class="acc">✺</span><span>HTTPS</span><span class="acc">✺</span><span>Doména a hosting</span><span class="acc">✺</span><span>Kontaktní formulář</span><span class="acc">✺</span><span>llms.txt</span><span class="acc">✺</span>
+  </div>
+</div>
+
+<div class="wrap">
+  <section style="padding:90px 0">
+    <h2 class="syne" style="margin:0 0 12px;font-size:64px">Ceník</h2>
+    <p style="margin:0 0 36px;color:#6A6A66">Najeďte myší na řádek ↓</p>
+    <div style="border-top:1.5px solid #121212;position:relative;z-index:0">
+      <div class="price"><span style="font-size:24px;font-weight:600">Web na míru <span style="font-weight:400;opacity:.6">· jedna stránka</span></span><span class="syne" style="font-size:44px">od 5 490 Kč <span class="arrow">→</span></span></div>
+      <div class="price"><span style="font-size:24px;font-weight:600">Další podstránka</span><span class="syne" style="font-size:44px">od 1 500 Kč <span class="arrow">→</span></span></div>
+      <div class="price"><span style="font-size:24px;font-weight:600">Hosting a doména <span style="font-weight:400;opacity:.6">· měsíčně</span></span><span class="syne" style="font-size:44px">100–400 Kč <span class="arrow">→</span></span></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px 32px;margin-top:40px;font-size:17px">
+      <span><span class="acc">✺</span> Doména, hosting a e-mail</span><span><span class="acc">✺</span> Responzivní design</span><span><span class="acc">✺</span> SEO a meta popisky</span>
+      <span><span class="acc">✺</span> Search Console a sitemap</span><span><span class="acc">✺</span> Soubor llms.txt</span><span><span class="acc">✺</span> HTTPS a zabezpečení</span>
+      <span><span class="acc">✺</span> Kontaktní formulář</span><span><span class="acc">✺</span> Galerie, reference, FAQ</span><span><span class="acc">✺</span> Úpravy textů a fotografií</span>
+    </div>
+  </section>
+
+  <section style="padding:20px 0 100px">
+    <h2 class="syne" style="margin:0 0 44px;font-size:64px">Jak to probíhá</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+      <div class="step" style="background:#fff;border-radius:24px;padding:30px"><p class="syne acc" style="margin:0;font-size:56px">01</p><p style="margin:14px 0 6px;font-weight:600;font-size:20px">Ozvete se nám</p><p style="margin:0;color:#6A6A66;line-height:1.5">Pár vět o tom, co potřebujete.</p></div>
+      <div class="step" style="background:#fff;border-radius:24px;padding:30px"><p class="syne acc" style="margin:0;font-size:56px">02</p><p style="margin:14px 0 6px;font-weight:600;font-size:20px">Návrh zdarma</p><p style="margin:0;color:#6A6A66;line-height:1.5">Podle vaší představy.</p></div>
+      <div class="step" style="background:#fff;border-radius:24px;padding:30px"><p class="syne acc" style="margin:0;font-size:56px">03</p><p style="margin:14px 0 6px;font-weight:600;font-size:20px">Pokračujeme</p><p style="margin:0;color:#6A6A66;line-height:1.5">Jen když se vám návrh líbí.</p></div>
+      <div class="step" style="background:#121212;color:#F1F0EC;border-radius:24px;padding:30px"><p class="syne acc" style="margin:0;font-size:56px">04</p><p style="margin:14px 0 6px;font-weight:600;font-size:20px">Konzultace u milníků</p><p style="margin:0;opacity:.7;line-height:1.5">Každý krok s vámi ověříme.</p></div>
+    </div>
+  </section>
+</div>
+
+<footer style="border-top:1.5px solid #121212">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding:24px 36px;font-size:14px;color:#6A6A66">
+    <span>© 2026 webovna.eu</span><span>Patrik Smuda · IČO: [DOPLNIT] · Fyzická osoba zapsaná v živnostenském rejstříku</span>
+  </div>
+</footer>
+</body>
+</html>
