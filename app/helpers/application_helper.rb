@@ -11,9 +11,9 @@ module ApplicationHelper
     data = {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
-      name: "Webovna",
+      name: "Webovat",
       description: "Tvorba webových stránek na míru pro živnostníky a malé firmy.",
-      url: "https://webovna.eu/",
+      url: "https://webovat.cz/",
       email: "patrik.smuda@seznam.cz",
       founder: { "@type": "Person", name: "Patrik Smuda" },
       address: {

@@ -1,7 +1,7 @@
-# Webovna: web for selling web development services
+also# Webovat: web for selling web development services
 
-- **Brand:** Webovna
-- **Domain:** webovna.eu
+- **Brand:** Webovat
+- **Domain:** webovat.cz
 - **Operator:** Patrik Smuda (živnostník). The footer must show name, sídlo, IČO and
   "Fyzická osoba zapsaná v živnostenském rejstříku" (§435 občanský zákoník);
   the owner fills in these details.
@@ -134,9 +134,9 @@ Idea: a developer's terminal look, but every text is plain Czech for non-tech cu
 ### TODO (owner)
 - [x] IČO and sídlo filled in (footer + privacy page).
 - [ ] Privacy page text was supplied by the owner: keep it word for word unless asked to change it.
-- [ ] Resend: create an API key, verify the domain webovna.eu, then `bin/rails credentials:edit`
-      → `resend: { api_key: ..., from: "Webovna <formular@webovna.eu>" }`.
-- [ ] Register the domain webovna.eu.
+- [ ] Resend: create an API key, verify the domain webovat.cz, then `bin/rails credentials:edit`
+      → `resend: { api_key: ..., from: "Webovat <formular@webovat.cz>" }`.
+- [ ] Register the domain webovat.cz.
 - [ ] Deploy (Kamal): fill in the server in `config/deploy.yml`.
 - [ ] After launch: Google Business Profile, Firmy.cz, Search Console + Seznam Webmaster (submit the sitemap).
 - [ ] Optional: a portfolio/references section once there are real projects.

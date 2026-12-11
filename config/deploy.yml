@@ -7,7 +7,7 @@ image: web_stack
 # Deploy to these servers.
 servers:
   web:
-    - 192.168.0.1
+    - 5.222.123.241
   # job:
   #   hosts:
   #     - 192.168.0.1
@@ -23,8 +23,8 @@ servers:
 proxy:
   ssl: true
   hosts:
-    - webovna.eu
-    - www.webovna.eu
+    - webovat.cz
+    - www.webovat.cz
 
 # Where you keep your container images.
 registry:

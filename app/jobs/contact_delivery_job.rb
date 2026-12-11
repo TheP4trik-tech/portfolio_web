@@ -10,6 +10,9 @@
 #   so the job fails straight away. Solid Queue keeps failed jobs, so nothing is lost and
 #   the job can be retried after the setup is fixed.
 class ContactDeliveryJob < ActionMailer::MailDeliveryJob
+  # The arguments are the customer's name, e-mail, phone and message: keep them out of the logs.
+  self.log_arguments = false
+
   RATE_LIMIT_ATTEMPTS = 48
   RATE_LIMIT_FALLBACK_WAIT = 1.hour
 

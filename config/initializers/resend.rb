@@ -2,5 +2,5 @@
 #   bin/rails credentials:edit
 #   resend:
 #     api_key: re_xxxxxxxx
-#     from: "Webovna <formular@webovna.eu>"   # once webovna.eu is verified in Resend
+#     from: "Webovat <formular@webovat.cz>"   # once webovat.cz is verified in Resend
 Resend.api_key = Rails.application.credentials.dig(:resend, :api_key)

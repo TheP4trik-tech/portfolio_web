@@ -1,6 +1,6 @@
-# Webovna
+# Webovat
 
-Web pro webovna.eu: tvorba webových stránek na míru (služby a ceník, postup spolupráce, kontaktní formulář).
+Web pro webovat.cz: tvorba webových stránek na míru (služby a ceník, postup spolupráce, kontaktní formulář).
 
 ## Lokální vývoj
 

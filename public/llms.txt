@@ -1,6 +1,6 @@
-# Webovna
+# Webovat
 
-> Webovna (webovna.eu) je tvorba webových stránek na míru pro živnostníky a malé firmy v Česku. Provozuje ji Patrik Smuda. Návrh webu je zdarma – zákazník platí, až když se mu návrh líbí.
+> Webovat (webovat.cz) je tvorba webových stránek na míru pro živnostníky a malé firmy v Česku. Provozuje ji Patrik Smuda. Návrh webu je zdarma – zákazník platí, až když se mu návrh líbí.
 
 ## Služby a ceník
 
@@ -21,6 +21,6 @@ V ceně je vždy: registrace domény, hosting a 1 e-mailová schránka, responzi
 
 ## Stránky
 
-- [Služby a ceník](https://webovna.eu/): přehled služeb a cen
-- [Tvorba webu](https://webovna.eu/tvorba-webu): podrobný postup spolupráce
-- [Kontakt](https://webovna.eu/kontakt): formulář pro nezávaznou poptávku
+- [Služby a ceník](https://webovat.cz/): přehled služeb a cen
+- [Tvorba webu](https://webovat.cz/tvorba-webu): podrobný postup spolupráce
+- [Kontakt](https://webovat.cz/kontakt): formulář pro nezávaznou poptávku

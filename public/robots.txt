@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 Disallow: /kontakt/odeslano
 
-Sitemap: https://webovna.eu/sitemap.xml
+Sitemap: https://webovat.cz/sitemap.xml

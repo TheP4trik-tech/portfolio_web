@@ -34,7 +34,7 @@ class PagesControllerTest < ActionDispatch::IntegrationTest
   test "sitemap lists all pages" do
     get sitemap_path
     assert_response :success
-    assert_includes response.body, "https://webovna.eu/tvorba-webu"
-    assert_includes response.body, "https://webovna.eu/kontakt"
+    assert_includes response.body, "https://webovat.cz/tvorba-webu"
+    assert_includes response.body, "https://webovat.cz/kontakt"
   end
 end

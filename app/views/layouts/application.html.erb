@@ -1,16 +1,24 @@
 <!DOCTYPE html>
+<% description = content_for?(:description) ? yield(:description) : "Tvorba webů na míru pro živnostníky a malé firmy. Návrh zdarma, platíte až když se vám líbí. Web na míru od 5 490 Kč." %>
 <html lang="cs">
   <head>
-    <title><%= content_for?(:title) ? "#{yield(:title)} | Webovna" : "Webovna – tvorba webů na míru" %></title>
+    <title><%= content_for?(:title) ? "#{yield(:title)} | Webovat" : "Webovat – tvorba webů na míru" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="<%= content_for?(:description) ? yield(:description) : "Tvorba webů na míru pro živnostníky a malé firmy. Návrh zdarma, platíte až když se vám líbí. Web na míru od 5 490 Kč." %>">
+    <meta name="description" content="<%= description %>">
     <meta name="theme-color" content="#F7F6F2">
-    <link rel="canonical" href="<%= "https://webovna.eu#{request.path == "/" ? "" : request.path}" %>">
+    <link rel="canonical" href="<%= "https://webovat.cz#{request.path == "/" ? "" : request.path}" %>">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="cs_CZ">
-    <meta property="og:site_name" content="Webovna">
-    <meta property="og:title" content="<%= content_for?(:title) ? yield(:title) : "Webovna – tvorba webů na míru" %>">
-    <meta name="application-name" content="Webovna">
+    <meta property="og:site_name" content="Webovat">
+    <meta property="og:title" content="<%= content_for?(:title) ? yield(:title) : "Webovat – tvorba webů na míru" %>">
+    <meta property="og:description" content="<%= description %>">
+    <meta property="og:url" content="<%= "https://webovat.cz#{request.path}" %>">
+    <meta property="og:image" content="https://webovat.cz/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Webovat: Technika je moje starost. Vy dostanete hotový web.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="application-name" content="Webovat">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
 
@@ -18,7 +26,7 @@
 
     <link rel="icon" href="/icon.png" type="image/png">
     <link rel="icon" href="/icon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="/icon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <%= preload_link_tag "figtree-latin.woff2", as: "font", type: "font/woff2", crossorigin: "anonymous" %>
 
     <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
@@ -30,7 +38,7 @@
 
     <div class="wrap">
       <header class="site-header">
-        <%= link_to root_path, class: "logo", "aria-label": "Webovna – úvod" do %>webovna<span>_</span><% end %>
+        <%= link_to root_path, class: "logo", "aria-label": "Webovat.cz – úvod" do %>webovat<span>.cz_</span><% end %>
         <nav class="site-nav" aria-label="Hlavní navigace">
           <%= nav_link "Služby a ceník", root_path %>
           <%= nav_link "Tvorba webu", tvorba_webu_path %>
@@ -45,7 +53,7 @@
 
     <footer class="site-footer">
       <div class="wrap">
-        <span>© <%= Date.current.year %> webovna.eu | Ostrava</span>
+        <span>© <%= Date.current.year %> webovat.cz | Ostrava</span>
         <%= link_to "Ochrana osobních údajů", ochrana_udaju_path %>
         <span>Patrik Smuda · Matěje Kopeckého 602/30, 708 00 Ostrava-Poruba · IČO: 30179084 · Fyzická osoba zapsaná v živnostenském rejstříku</span>
       </div>

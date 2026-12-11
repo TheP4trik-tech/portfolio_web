@@ -58,7 +58,7 @@ Rails.application.configure do
   # config.action_mailer.raise_delivery_errors = false
 
   # Set host to be used by links generated in mailer templates.
-  config.action_mailer.default_url_options = { host: "webovna.eu", protocol: "https" }
+  config.action_mailer.default_url_options = { host: "webovat.cz", protocol: "https" }
 
   # Emails go out through the Resend API (API key: config/initializers/resend.rb).
   config.action_mailer.delivery_method = :resend
@@ -84,7 +84,7 @@ Rails.application.configure do
   config.active_record.attributes_for_inspect = [ :id ]
 
   # Enable DNS rebinding protection and other `Host` header attacks.
-  config.hosts = [ "webovna.eu", "www.webovna.eu" ]
+  config.hosts = [ "webovat.cz", "www.webovat.cz" ]
 
   # Skip DNS rebinding protection for the default health check endpoint.
   config.host_authorization = { exclude: ->(request) { request.path == "/up" } }

@@ -18,6 +18,9 @@ module WebStack
 
     # The whole site is in Czech.
     config.i18n.default_locale = :cs
+
+    # No image uploads on this site, so no image_processing gem (it had security advisories).
+    config.active_storage.variant_processor = :disabled
     config.i18n.available_locales = [ :cs, :en ]
     config.time_zone = "Prague"
 
