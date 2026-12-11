@@ -1,4 +1,4 @@
-also# Webovat: web for selling web development services
+alsoq# Webovat: web for selling web development services
 
 - **Brand:** Webovat
 - **Domain:** webovat.cz
