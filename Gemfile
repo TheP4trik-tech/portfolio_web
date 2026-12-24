@@ -62,4 +62,4 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "resend", "~> 1.23"
+gem "resend", "~> 1.24"
